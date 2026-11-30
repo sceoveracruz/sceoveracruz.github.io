@@ -22,8 +22,8 @@ Acceso: pide el usuario y la contraseña de GitHub al responsable (no se escribe
 
 Las noticias están organizadas POR MES, un archivo por mes:
 
-    js/noticias/2026-11.js   (noviembre 2026)
-    js/noticias/2026-10.js   (octubre 2026)
+    js/noticias/2026/2026-11.js   (noviembre 2026)
+    js/noticias/2026/2026-10.js   (octubre 2026)
     ...
     js/noticias/config.js    (lista de los meses que existen)
 
@@ -31,7 +31,7 @@ Ya NO se edita js/boletines.js para agregar noticias.
 
 --- 1.1 Agregar una noticia en el mes actual ---
 
-PASO 1 - Abre el archivo del mes en curso (ej. js/noticias/2026-11.js).
+PASO 1 - Abre el archivo del mes en curso (ej. js/noticias/2026/2026-11.js).
 
 PASO 2 - Elige un "id" nuevo: el id más alto que exista + 1 (si la última
 noticia es la 55, la nueva es la 56). El id nunca se repite, ni entre meses.
@@ -70,7 +70,7 @@ el que existe, y sube las imágenes (ver sección 2).
 
 --- 1.2 Cuando empieza un MES NUEVO (ej. diciembre 2026) ---
 
-   1. Copia el archivo del mes anterior (js/noticias/2026-11.js), cámbiale el
+   1. Copia el archivo del mes anterior (js/noticias/2026/2026-11.js), cámbiale el
       nombre a 2026-12.js y borra las noticias, dejando solo esto:
 
           window.NOTICIAS_POR_MES = window.NOTICIAS_POR_MES || {};
@@ -88,7 +88,7 @@ el que existe, y sube las imágenes (ver sección 2).
               '2026-11',
               ...
 
-   3. Sube los dos archivos (2026-12.js y config.js) a js/noticias/.
+   3. Sube los dos archivos (2026-12.js a js/noticias/2026/ y config.js a js/noticias/.
 
 NOTA: no hay que tocar boletines.html, historico.html ni index.html. El inicio
 carga solo el mes más reciente, Boletines carga los meses necesarios para
@@ -107,7 +107,7 @@ Las noticias anteriores pueden seguir en imagenes/noticias/ (cada nota
 guarda su propia ruta); solo las nuevas van en subcarpetas.
 
 Nombres de archivo recomendados (deben coincidir con lo que pones en
-js/noticias/AAAA-MM.js), todo en minúsculas y sin espacios ni acentos:
+js/noticias/AAAA/AAAA-MM.js), todo en minúsculas y sin espacios ni acentos:
    - Imagen principal:        n56.webp
    - Imágenes adicionales:    n56-1.webp, n56-2.webp, etc.
    - Formato .webp de unos 1200 px de ancho y 150-250 KB

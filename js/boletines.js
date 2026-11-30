@@ -1,7 +1,7 @@
 // ============================================================
 //  boletines.js  –  LÓGICA de noticias, boletines e histórico
-//  Las noticias NO están aquí: viven en js/noticias/AAAA-MM.js (un archivo
-//  por mes). La lista de meses está en js/noticias/config.js.
+//  Las noticias NO están aquí: viven en js/noticias/AAAA/AAAA-MM.js (un archivo
+//  por mes, en una carpeta por año). La lista de meses está en js/noticias/config.js.
 //  Este archivo normalmente ya no hay que editarlo.
 // ============================================================
 
@@ -24,9 +24,11 @@ function _cargarMes(mes) {
         if (_mesesIntentados[mes] || window.NOTICIAS_POR_MES[mes]) { _mesesIntentados[mes] = true; resolve(); return; }
         _mesesIntentados[mes] = true;
         const s = document.createElement('script');
-        s.src = 'js/noticias/' + mes + '.js?v=' + Math.floor(Date.now() / 60000);
+        // '2026-11' -> js/noticias/2026/2026-11.js (una carpeta por año)
+        const anio = mes.split('-')[0];
+        s.src = 'js/noticias/' + anio + '/' + mes + '.js?v=' + Math.floor(Date.now() / 60000);
         s.onload = resolve;
-        s.onerror = function () { console.warn('No se pudo cargar js/noticias/' + mes + '.js'); resolve(); };
+        s.onerror = function () { console.warn('No se pudo cargar ' + s.src); resolve(); };
         document.head.appendChild(s);
     });
 }

@@ -1,7 +1,7 @@
 // ============================================================
 //  Lista de meses con noticias (el más reciente PRIMERO).
 //  Cuando empiece un mes nuevo:
-//    1) crea el archivo js/noticias/AAAA-MM.js (copia el del mes anterior y vacíalo)
+//    1) crea el archivo js/noticias/AAAA/AAAA-MM.js (la carpeta del año; si es enero, créala también) (copia el del mes anterior y vacíalo)
 //    2) agrega aquí su nombre al PRINCIPIO de la lista.
 // ============================================================
 window.MESES_NOTICIAS = [
