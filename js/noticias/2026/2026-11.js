@@ -6,7 +6,46 @@
 // ============================================================
 window.NOTICIAS_POR_MES = window.NOTICIAS_POR_MES || {};
 window.NOTICIAS_POR_MES['2026-11'] = [
-
+    {
+        id: 56,
+        titulo: "CECATI 72 se suma a la lucha contra la violencia de género con el listón naranja en el 25N",
+        textoPrevio: "En el marco del Día Internacional de la Eliminación de la Violencia contra la Mujer, la comunidad educativa del CECATI 72 se une a la campaña del “listón naranja”, alzando la voz y visibilizando con un símbolo naranja para erradicar todas las formas de violencia contra las mujeres y las niñas, promoviendo una cultura de respeto, igualdad y paz.",
+        textoCompleto: "<strong>Cosoleacaque, Veracruz.</strong> En el marco del <strong>25 de noviembre, Día Internacional de la Eliminación de la Violencia contra las Mujeres</strong>, el <strong>CECATI 72</strong> se sumó a esta importante conmemoración portando el <strong>listón naranja</strong>, como símbolo de solidaridad y compromiso con la prevención y erradicación de las distintas formas de violencia que afectan a mujeres y niñas.<br><br>A través de esta iniciativa, el plantel busca contribuir a visibilizar las distintas formas de violencia, generar conciencia sobre la importancia de prevenirlas y promover espacios seguros, donde prevalezcan el respeto, la igualdad y el bienestar de todas las personas.<br><br>La participación de la comunidad educativa en estas acciones permite fortalecer la reflexión y el compromiso colectivo para construir entornos libres de violencia, donde las mujeres y las niñas puedan ejercer plenamente sus derechos y desarrollarse con seguridad y dignidad.<br><br>La colocación del listón naranja en las instalaciones del plantel no es solo un gesto simbólico: representa la adhesión activa de estudiantes, docentes y personal administrativo a una causa global que exige transformaciones culturales y estructurales.<br><br>Desde la dirección del centro se subrayó que la educación técnica y para el trabajo tiene un papel clave en la construcción de entornos libres de violencia, promoviendo la igualdad sustantiva y el respeto a los derechos humanos desde las aulas y los talleres.<br><br>Con esta actividad, el <strong>CECATI 72</strong> refrenda su compromiso con la construcción de una cultura de respeto, igualdad y paz, convencido de que la transformación comienza con la conciencia y la participación de todas y todos.<br><br><strong>Construyamos un mundo diferente: libre de violencia para todas las mujeres y las niñas.</strong>",
+        imagen: "imagenes/noticias/2026/11/noticia56.webp",
+        imagenesAdicionales: [
+            "imagenes/noticias/2026/11/noticia56-1.webp",
+            "imagenes/noticias/2026/11/noticia56-2.webp",
+            "imagenes/noticias/2026/11/noticia56-3.webp",
+            "imagenes/noticias/2026/11/noticia56-4.webp",
+            "imagenes/noticias/2026/11/noticia56-5.webp",
+            "imagenes/noticias/2026/11/noticia56-6.webp",
+            "imagenes/noticias/2026/11/noticia56-7.webp",
+            {
+                tipo: "video",
+                miniatura: "imagenes/noticias/2026/11/noticia56-video.webp",
+                enlace: "https://www.facebook.com/reel/1044470968670935"
+            },
+            {
+                tipo: "video",
+                miniatura: "imagenes/noticias/2026/11/noticia56-video2.webp",
+                enlace: "https://www.facebook.com/reel/1665021881793527"
+            },
+            {
+                tipo: "video",
+                miniatura: "imagenes/noticias/2026/11/noticia56-video3.webp",
+                enlace: "https://www.facebook.com/reel/1502175291814700"
+            },
+            {
+                tipo: "video",
+                miniatura: "imagenes/noticias/2026/11/noticia56-video4.webp",
+                enlace: "https://www.facebook.com/reel/4439806199606746"
+            },
+        ],
+        fecha: "25-11-2026",
+        mes: "Noviembre",
+        anio: "2026"
+    },
+    
     {
         id: 55,
         titulo: "CECATI 170 concluye curso de Inteligencia Artificial e inicia Inglés para Experiencias",
