@@ -7,6 +7,24 @@
 window.NOTICIAS_POR_MES = window.NOTICIAS_POR_MES || {};
 window.NOTICIAS_POR_MES['2026-11'] = [
     {
+        id: 57,
+        titulo: "Estudiantes de Informática del CECATI 151 viven experiencia educativa en el Museo Bola de Oro Finca Roma",
+        textoPrevio: "Alumnos del grupo Informática – AULA POETA del CECATI 151 Xalapa realizaron una visita escolar al Museo Bola de Oro Finca Roma, donde conocieron el proceso del café, recorrieron las instalaciones y fortalecieron su vinculación con el entorno productivo regional.",
+        textoCompleto: "<strong>Xalapa, Veracruz.</strong> Con la convicción de que <strong>aprender también es vivir nuevas experiencias</strong>, el <strong>CECATI 151 Xalapa</strong> agradece sinceramente al <strong>Museo Bola de Oro Finca Roma</strong> por abrir las puertas de sus instalaciones y recibir con entusiasmo a los estudiantes del grupo de Informática – AULA POETA.<br><br>Durante esta enriquecedora visita escolar, los alumnos tuvieron la oportunidad de recorrer guiadamente el museo, descubrir la cultura y tradición cafetalera de la región, y compartir una degustación que convirtió la jornada en un momento especial de aprendizaje vivencial.<br><br>Este tipo de actividades fortalecen la formación más allá del aula y permiten acercar a los estudiantes al entorno productivo de su comunidad, generando puentes entre la educación técnica y la realidad laboral.<br><br>Desde el CECATI 151 Xalapa se reafirma que la <strong>vinculación con empresas e instituciones es fundamental</strong> para impulsar una educación para el trabajo pertinente, de calidad y con mayores oportunidades de desarrollo para las y los jóvenes.<br><br>La institución educativa expresa su reconocimiento al Museo Bola de Oro Finca Roma por su hospitalidad, disposición y compromiso con la educación, y ratifica su voluntad de <strong>seguir construyendo alianzas que transforman vidas y generan oportunidades</strong>",
+        imagen: "imagenes/noticias/2026/11/noticia57.webp",
+        imagenesAdicionales: [
+            "imagenes/noticias/2026/11/noticia57-1.webp",
+            "imagenes/noticias/2026/11/noticia57-2.webp",
+            "imagenes/noticias/2026/11/noticia57-3.webp",
+            "imagenes/noticias/2026/11/noticia57-4.webp",
+            "imagenes/noticias/2026/11/noticia57-5.webp",
+            "imagenes/noticias/2026/11/noticia57-6.webp",
+        ],
+        fecha: "25-11-2026",
+        mes: "Noviembre",
+        anio: "2026"
+    },
+    {
         id: 56,
         titulo: "CECATI 72 se suma a la lucha contra la violencia de género con el listón naranja en el 25N",
         textoPrevio: "En el marco del Día Internacional de la Eliminación de la Violencia contra la Mujer, la comunidad educativa del CECATI 72 se une a la campaña del “listón naranja”, alzando la voz y visibilizando con un símbolo naranja para erradicar todas las formas de violencia contra las mujeres y las niñas, promoviendo una cultura de respeto, igualdad y paz.",
