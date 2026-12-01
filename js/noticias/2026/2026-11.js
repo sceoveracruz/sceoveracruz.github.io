@@ -6,6 +6,39 @@
 // ============================================================
 window.NOTICIAS_POR_MES = window.NOTICIAS_POR_MES || {};
 window.NOTICIAS_POR_MES['2026-11'] = [
+    //{
+    //    id: 58,
+    //    titulo: " ",
+    //    textoPrevio: " ",
+    //    textoCompleto: " ",
+    //    imagen: "imagenes/noticias/2026/11/noticia58.webp",
+    //    imagenesAdicionales: [
+    //        "imagenes/noticias/2026/11/noticia58-1.webp",
+    //        "imagenes/noticias/2026/11/noticia58-2.webp",
+    //        "imagenes/noticias/2026/11/noticia58-3.webp",
+    //    ],
+    //    fecha: "25-11-2026",
+    //    mes: "Noviembre",
+    //    anio: "2026"
+    //},
+
+    {
+        id: 59,
+        titulo: "La DGCFT participa en el Evento Nacional CANACAR 2026 para fortalecer la profesionalización del autotransporte en México",
+        textoPrevio: "En representación de la Secretaría de Educación Pública, la Mtra. Diana Álvarez Maury, Directora Técnica de la DGCFT, participó en el Evento Nacional CANACAR 2026, destacando la relevancia de la capacitación, la profesionalización y la certificación de competencias para el desarrollo estratégico del autotransporte de carga.",
+        textoCompleto: "<strong>Ciudad de México.</strong> En el marco del <strong>Evento Nacional CANACAR 2026</strong>, celebrado el pasado 27 de noviembre en el Hotel Hilton Mexico City Reforma, la <strong>Dirección General de Centros de Formación para el Trabajo (DGCFT)</strong> reafirmó su papel fundamental en la profesionalización del sector. La Mtra. Diana Álvarez Maury, Directora Técnica de la DGCFT, asistió en representación de la Dra. Tania Rodríguez Mora, Subsecretaria de Educación Media Superior de la Secretaría de Educación Pública.<br><br>Durante el encuentro, se reconoció la labor de empresas y personas que, mediante su <strong>compromiso, profesionalismo y esfuerzo cotidiano</strong>, impulsan el fortalecimiento y la modernización del autotransporte de carga en el país. El evento sirvió como plataforma para promover una cultura de <strong>calidad, seguridad y mejora continua</strong> en una industria que constituye un pilar estratégico para la economía mexicana.<br><br>Al hacer uso de la palabra, la Directora Técnica destacó que la colaboración estrecha entre las <strong>instituciones educativas, organismos empresariales e instancias gubernamentales</strong> es indispensable. Subrayó que, a través de la capacitación, la profesionalización y la certificación de competencias laborales, es posible responder con eficacia a los desafíos actuales y futuros que enfrenta este sector vital para el desarrollo nacional.<br><br>Desde la DGCFT se extendió una felicitación a todas las personas y compañías galardonadas, refrendando su compromiso inquebrantable con la formación del talento humano. Se enfatizó que quienes integran esta industria no solo trasladan mercancías, sino que también <strong>transportan oportunidades, bienestar, desarrollo y futuro</strong> para todo México.",
+        imagen: "imagenes/noticias/2026/11/noticia59.webp",
+        imagenesAdicionales: [
+            "imagenes/noticias/2026/11/noticia59-1.webp",
+            "imagenes/noticias/2026/11/noticia59-2.webp",
+            "imagenes/noticias/2026/11/noticia59-3.webp",
+            "imagenes/noticias/2026/11/noticia59-4.webp",
+        ],
+        fecha: "25-11-2026",
+        mes: "Noviembre",
+        anio: "2026"
+    },
+
     {
         id: 58,
         titulo: "CECATI 72 activa protocolo de seguridad tras sismo de magnitud 6.8; instalaciones seguras, informa Brigada de Protección Civil",
