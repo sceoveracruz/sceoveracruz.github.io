@@ -7,6 +7,25 @@
 window.NOTICIAS_POR_MES = window.NOTICIAS_POR_MES || {};
 window.NOTICIAS_POR_MES['2026-11'] = [
     {
+        id: 58,
+        titulo: "CECATI 72 activa protocolo de seguridad tras sismo de magnitud 6.8; instalaciones seguras, informa Brigada de Protección Civil",
+        textoPrevio: "Luego del temblor registrado esta mañana con epicentro en Chiapas, la Brigada Interna de Protección Civil del plantel realizó una revisión exhaustiva de aulas, talleres, oficinas y salidas de emergencia. No se reportan daños estructurales y la comunidad educativa permanece en condiciones seguras.",
+        textoCompleto: "<strong>Cosoleacaque, Veracruz.</strong> Tras el sismo de magnitud preliminar 6.8 registrado esta mañana, con epicentro a 30 kilómetros al suroeste de Tonalá, Chiapas, la <strong>Brigada Interna de Protección Civil del CECATI 72</strong> activó de inmediato el protocolo de revisión estructural en todas las instalaciones del plantel.<br><br>Durante el recorrido se verificaron aulas, talleres, oficinas, pasillos, salidas de emergencia y puntos de reunión, con la finalidad de <strong>garantizar que el inmueble se encuentre en condiciones seguras</strong> para alumnos, docentes y personal administrativo.<br><br>La inspección concluyó sin novedades: no se detectaron daños estructurales ni riesgos para la comunidad educativa, por lo que las actividades pueden desarrollarse con normalidad bajo vigilancia permanente.<br><br>Desde la dirección del centro se reiteró que <strong>la seguridad de la comunidad es la prioridad absoluta</strong> y que se mantiene monitoreo constante, atentos a los boletines y recomendaciones de las autoridades oficiales de Protección Civil.<br><br>El CECATI 72 agradeció el compromiso y la pronta respuesta de su Brigada Interna de Protección Civil, y exhortó a estudiantes, docentes y personal a <strong>mantenerse informados únicamente por medios oficiales</strong> y reportar cualquier emergencia al <strong>911</strong>.<br><br><strong>La prevención y la preparación salvan vidas.</strong>",
+        imagen: "imagenes/noticias/2026/11/noticia58.webp",
+        imagenesAdicionales: [
+            "imagenes/noticias/2026/11/noticia58-1.webp",
+            "imagenes/noticias/2026/11/noticia58-2.webp",
+            "imagenes/noticias/2026/11/noticia58-3.webp",
+            "imagenes/noticias/2026/11/noticia58-4.webp",
+            "imagenes/noticias/2026/11/noticia58-5.webp",
+            "imagenes/noticias/2026/11/noticia58-6.webp",
+        ],
+        fecha: "25-11-2026",
+        mes: "Noviembre",
+        anio: "2026"
+    },
+
+    {
         id: 57,
         titulo: "Estudiantes de Informática del CECATI 151 viven experiencia educativa en el Museo Bola de Oro Finca Roma",
         textoPrevio: "Alumnos del grupo Informática – AULA POETA del CECATI 151 Xalapa realizaron una visita escolar al Museo Bola de Oro Finca Roma, donde conocieron el proceso del café, recorrieron las instalaciones y fortalecieron su vinculación con el entorno productivo regional.",
@@ -24,6 +43,7 @@ window.NOTICIAS_POR_MES['2026-11'] = [
         mes: "Noviembre",
         anio: "2026"
     },
+
     {
         id: 56,
         titulo: "CECATI 72 se suma a la lucha contra la violencia de género con el listón naranja en el 25N",
