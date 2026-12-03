@@ -5,6 +5,7 @@
 //    2) agrega aquí su nombre al PRINCIPIO de la lista.
 // ============================================================
 window.MESES_NOTICIAS = [
+    '2026-12',
     '2026-11',
     '2026-10',
     '2026-09',
