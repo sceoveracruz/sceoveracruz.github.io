@@ -5,7 +5,7 @@
 //  Ver INSTRUCCIONES-ACTUALIZAR-SITIO.txt (sección 1).
 // ============================================================
 window.NOTICIAS_POR_MES = window.NOTICIAS_POR_MES || {};
-window.NOTICIAS_POR_MES['2026-11'] = [
+window.NOTICIAS_POR_MES['2026-12'] = [
 
     //{
     //    id: 58,
