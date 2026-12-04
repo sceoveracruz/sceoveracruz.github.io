@@ -18,10 +18,34 @@ window.NOTICIAS_POR_MES['2026-12'] = [
     //        "imagenes/noticias/2026/11/noticia58-2.webp",
     //        "imagenes/noticias/2026/11/noticia58-3.webp",
     //    ],
-    //    fecha: "25-11-2026",
-    //    mes: "Noviembre",
+    //    fecha: "25-12-2026",
+    //    mes: "Diciembre",
     //    anio: "2026"
     //},
+    {
+        id: 61,
+        titulo: "Comunidad del CECATI No. 72 se suma a la Jornada Nacional de Tequios por la Transformación",
+        textoPrevio: "Estudiantes, docentes y personal del plantel realizaron acciones colaborativas de mejoramiento de espacios y cuidado ambiental, fortaleciendo la cultura de paz, la responsabilidad social y el trabajo en equipo dentro de la comunidad educativa.",
+        textoCompleto: "<strong>Cosoleacaque, Veracruz.</strong> La comunidad educativa del <strong>CECATI No. 72</strong> participó activamente en la <strong>Jornada Nacional de Tequios por la Transformación</strong>, una iniciativa orientada a realizar tareas de mejoramiento de los espacios escolares y al fortalecimiento de la participación comunitaria.<br><br>A través de esta jornada de trabajo colaborativo, estudiantes y personal de la institución unieron esfuerzos para llevar a cabo labores de limpieza, mantenimiento y acondicionamiento del inmueble, reafirmando el compromiso con el <strong>cuidado del entorno y la sustentabilidad</strong>.<br><br>Estas acciones no solo permiten contar con <strong>instalaciones más limpias, seguras y armoniosas</strong>, sino que también impulsan la construcción de una cultura de paz y responsabilidad social entre las y los jóvenes en formación.<br><br>Desde la dirección del centro se expresó un sincero agradecimiento a todas las personas que sumaron su entusiasmo y esfuerzo a esta actividad, destacando que el trabajo en equipo representa la herramienta fundamental para <strong>transformar positivamente la comunidad y el entorno educativo</strong>.<br><br>",
+        imagen: "imagenes/noticias/2026/12/noticia61.webp",
+        imagenesAdicionales: [
+            "imagenes/noticias/2026/12/noticia61-1.webp",
+            "imagenes/noticias/2026/12/noticia61-2.webp",
+            "imagenes/noticias/2026/12/noticia61-3.webp",
+            "imagenes/noticias/2026/12/noticia61-4.webp",
+            "imagenes/noticias/2026/12/noticia61-5.webp",
+            "imagenes/noticias/2026/12/noticia61-6.webp",
+            "imagenes/noticias/2026/12/noticia61-7.webp",
+            "imagenes/noticias/2026/12/noticia61-8.webp",
+            "imagenes/noticias/2026/12/noticia61-9.webp",
+            "imagenes/noticias/2026/12/noticia61-10.webp",
+            "imagenes/noticias/2026/12/noticia61-11.webp",
+            "imagenes/noticias/2026/12/noticia61-12.webp",
+        ],
+        fecha: "03-12-2026",
+        mes: "Diciembre",
+        anio: "2026"
+    },
 
     {
         id: 60,
